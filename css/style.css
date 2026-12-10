@@ -705,3 +705,6 @@ address { font-style: normal; margin-bottom: 1.5rem; line-height: 1.8; }
 .voucher-cards .voucher-front { position: relative; z-index: 2; }
 .voucher-cards .voucher-back:hover { z-index: 3; transform: rotate(0) scale(1.02); }
 @media (max-width: 820px) { .voucher-cards .voucher-back { transform: rotate(2deg); } .voucher-cards .voucher-front { transform: rotate(-1.5deg); } }
+
+.download { text-align: center; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.download p { margin: .8rem 0 0; color: #cfdcd4; font-size: .95rem; }
