@@ -31,7 +31,7 @@ Alle Stellen zum Ausfüllen sind mit `[ECKIGEN KLAMMERN]` markiert
 2. Neues **öffentliches** Repository erstellen, z. B. `imkerei`.
 3. Alle Dateien hochladen („Add file → Upload files“) oder per `git push`.
 4. Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
-5. Nach 1–2 Minuten erreichbar unter `https://janukalaka.github.io/imkerei-graf/`.
+5. Nach 1–2 Minuten erreichbar unter `https://www.bienenluft-graf-hof.at/`.
 6. Optional: eigene Domain (z. B. `imkerei-name.at`, ca. 10–20 €/Jahr) unter
    Settings → Pages → Custom domain eintragen, „Enforce HTTPS“ aktivieren.
 
